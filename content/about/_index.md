@@ -17,7 +17,7 @@ about:
   greeting: "你好，我是 Cheng-Chih 。"
   subtitle: "我會在這裡記錄一些日常生活、內心murmur、反思、興趣與經驗。"
 
-  photo: "/photos/2026/09/hehuanshan-02.jpg"
+  photo: "/photos/2026/10/000272310032.jpg"
   photo_alt: "山巒與雲海"
 
   tags:
